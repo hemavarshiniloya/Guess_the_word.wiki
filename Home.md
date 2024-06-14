@@ -19,7 +19,7 @@ pip install streamlit
 _Running the Game_
 To start the game, run the following command in your terminal:
 streamlit run app.py
-![]("C:\Users\hemav\OneDrive\Pictures\Screenshots\Screenshot 20
+  ![]("C:\Users\hemav\OneDrive\Pictures\Screenshots\Screenshot 20
 
 This will open a new tab in your web browser with the game interface.
 ![]("C:\Users\hemav\OneDrive\Pictures\Screenshots\Screenshot (228).png")24-06-14 191909.png")
